@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Cholo Magbaril — BSIT Student & Aspiring Web Developer turning ideas into interactive websites."
+  />
+  <title>Cholo Magbaril — Web Developer Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="top">
+  <!-- Accessibility skip link -->
+  <a class="skip-link" href="#content">Skip to Content</a>
+
+  <div class="page-wrapper">
+    <div class="layout">
+      <!-- Left Column: Sticky Sidebar / Hero -->
+      <header class="sidebar">
+        <div class="sidebar-top">
+          <h1 class="sidebar-name">
+            <a href="#top">Cholo Magbaril</a>
+          </h1>
+          <p class="sidebar-role">BSIT Student &amp; Aspiring Web Developer</p>
+          <p class="sidebar-tagline">Turning ideas into interactive websites.</p>
+
+          <nav class="nav" aria-label="In-page jump links">
+            <ul class="nav-list">
+              <li>
+                <a class="nav-link active" href="#about">
+                  <span class="nav-indicator" aria-hidden="true"></span>
+                  <span class="nav-text">About</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav-link" href="#projects-skills">
+                  <span class="nav-indicator" aria-hidden="true"></span>
+                  <span class="nav-text">Skills &amp; Projects</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav-link" href="#contact">
+                  <span class="nav-indicator" aria-hidden="true"></span>
+                  <span class="nav-text">Contact</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <ul class="social-links" aria-label="Social media and contact links">
+          <li>
+            <a
+              class="social-link"
+              href="https://github.com/kievwykkyd"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              title="GitHub"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              class="social-link"
+              href="https://www.linkedin.com/in/cholo-espina-99986537b/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              title="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              class="social-link"
+              href="mailto:choloespina2005@gmail.com"
+              aria-label="Email Cholo Magbaril"
+              title="choloespina2005@gmail.com"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </header>
+
+      <!-- Right Column: Scrollable Main Content -->
+      <main id="content" class="main-content">
+        <!-- Section 1: About -->
+        <section id="about" class="section" aria-labelledby="heading-about">
+          <div class="section-header">
+            <h2 id="heading-about" class="section-title">About</h2>
+          </div>
+
+          <div class="about-copy">
+            <p>
+              I’m an Information Technology student with a strong interest in building clean,
+              responsive, and user-focused web applications. My journey in tech started with
+              curiosity about how websites work behind the scenes, which quickly turned into a
+              passion for turning ideas into functional digital experiences through code.
+            </p>
+            <p>
+              Right now, I’m focused on sharpening my foundational skills in
+              <span class="highlight">HTML</span>, <span class="highlight">CSS</span>, and
+              <span class="highlight">JavaScript</span> while actively learning modern frameworks
+              like <span class="highlight">React</span> and <span class="highlight">Nuxt</span>.
+              Exploring both ecosystems has helped me understand component-based architecture,
+              state management, and how to build fast, scalable interfaces from the ground up.
+            </p>
+            <p>
+              Outside of coursework, I enjoy experimenting with new web tools, refining my UI design
+              sense, and building personal projects that challenge me to write cleaner, more
+              maintainable code. I’m always looking for opportunities to learn, collaborate, and
+              grow as a developer.
+            </p>
+          </div>
+        </section>
+
+        <!-- Section 2: Skills & Projects -->
+        <section id="projects-skills" class="section" aria-labelledby="heading-projects-skills">
+          <div class="section-header">
+            <h2 id="heading-projects-skills" class="section-title">Skills &amp; Projects</h2>
+          </div>
+
+          <!-- Skills Subsection -->
+          <div class="skills-block" aria-labelledby="heading-skills">
+            <h3 id="heading-skills" class="subsection-heading">Technical Skills</h3>
+
+            <div class="skills-grid">
+              <div class="skill-group">
+                <h4 class="skill-category">Languages</h4>
+                <ul class="pill-list" aria-label="Programming and markup languages">
+                  <li class="pill">HTML5</li>
+                  <li class="pill">CSS3</li>
+                  <li class="pill">JavaScript (ES6+)</li>
+                </ul>
+              </div>
+
+              <div class="skill-group">
+                <h4 class="skill-category">Frameworks &amp; Libraries</h4>
+                <ul class="pill-list" aria-label="Frameworks and libraries">
+                  <li class="pill">React</li>
+                  <li class="pill">Nuxt</li>
+                  <li class="pill">Vue.js</li>
+                  <li class="pill">Tailwind CSS</li>
+                </ul>
+              </div>
+
+              <div class="skill-group">
+                <h4 class="skill-category">Tools &amp; Deployment</h4>
+                <ul class="pill-list" aria-label="Developer tools and deployment platforms">
+                  <li class="pill">Git</li>
+                  <li class="pill">GitHub</li>
+                  <li class="pill">Vercel</li>
+                  <li class="pill">VS Code</li>
+                  <li class="pill">Figma</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projects Subsection -->
+          <div class="projects-block" aria-labelledby="heading-projects">
+            <h3 id="heading-projects" class="subsection-heading">Featured Projects</h3>
+
+            <div class="projects-list" id="projects-list">
+              <!-- Project 1 -->
+              <article class="project-card" tabindex="0">
+                <div class="project-thumbnail">
+                  <img
+                    src="assets/images/project-task-reminder.svg"
+                    alt="Preview of the Student Task Reminder System dashboard with task tracking and audit logs"
+                    width="400"
+                    height="250"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="project-details">
+                  <h4 class="project-title">
+                    Student Task Reminder System
+                  </h4>
+
+                  <p class="project-description">
+                    The Student Task Reminder System is a lightweight, distributed web application
+                    designed to help students track, manage, and organize academic deadlines. Built
+                    with full CRUD functionality and automated overdue detection, the system
+                    integrates a secondary Audit Service for real-time asynchronous action logging,
+                    a Data Transformation engine for exporting CSV and XSLT-styled XML reports, and
+                    an OS-level automation workflow for one-click database backups.
+                  </p>
+
+                  <dl class="tech-breakdown">
+                    <div class="tech-row">
+                      <dt>Frontend</dt>
+                      <dd>HTML5, CSS3, Vanilla JavaScript (Fetch API)</dd>
+                    </div>
+                    <div class="tech-row">
+                      <dt>Core Backend &amp; DB</dt>
+                      <dd>JSON Server (Port 3000), db.json</dd>
+                    </div>
+                    <div class="tech-row">
+                      <dt>Audit &amp; Automation</dt>
+                      <dd>Node.js, Express.js, CORS (Port 4000)</dd>
+                    </div>
+                    <div class="tech-row">
+                      <dt>Data Transformation</dt>
+                      <dd>JSON, CSV (Blob API), XML, XSLT (style.xsl)</dd>
+                    </div>
+                    <div class="tech-row">
+                      <dt>OS Scripting</dt>
+                      <dd>Node.js native modules (fs, path, child_process)</dd>
+                    </div>
+                    <div class="tech-row">
+                      <dt>Dev Tools</dt>
+                      <dd>Visual Studio Code, Live Server, npm</dd>
+                    </div>
+                  </dl>
+
+                  <ul class="pill-list" aria-label="Student Task Reminder System technologies">
+                    <li class="pill">HTML5</li>
+                    <li class="pill">CSS3</li>
+                    <li class="pill">JavaScript (Fetch API)</li>
+                    <li class="pill">JSON Server</li>
+                    <li class="pill">Node.js</li>
+                    <li class="pill">Express.js</li>
+                    <li class="pill">CORS</li>
+                    <li class="pill">XML / XSLT</li>
+                    <li class="pill">CSV (Blob API)</li>
+                    <li class="pill">npm</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- Project 2 -->
+              <article class="project-card" tabindex="0">
+                <div class="project-thumbnail">
+                  <img
+                    src="assets/images/project-gaming-landing.svg"
+                    alt="Preview of the dark-themed Gaming Landing Page featuring hero trailer and character cards"
+                    width="400"
+                    height="250"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="project-details">
+                  <h4 class="project-title">
+                    Gaming Landing Page
+                  </h4>
+
+                  <p class="project-description">
+                    A responsive gaming landing page built to highlight game trailers, featured
+                    characters, and community links. It uses a dark-themed layout, smooth
+                    navigation, and interactive elements to give visitors a fast and engaging
+                    experience on both desktop and mobile screens.
+                  </p>
+
+                  <dl class="tech-breakdown">
+                    <div class="tech-row">
+                      <dt>HTML5</dt>
+                      <dd>Structures the page layout, semantic sections, and embedded media.</dd>
+                    </div>
+                    <div class="tech-row">
+                      <dt>CSS3</dt>
+                      <dd>
+                        Handles the dark-mode styling, responsive grids (Flexbox and CSS Grid),
+                        hover effects, and visual transitions.
+                      </dd>
+                    </div>
+                    <div class="tech-row">
+                      <dt>JavaScript</dt>
+                      <dd>
+                        Powers interactive features like mobile navigation menus, image sliders,
+                        trailer popups, and scroll effects.
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <ul class="pill-list" aria-label="Gaming Landing Page technologies">
+                    <li class="pill">HTML5</li>
+                    <li class="pill">CSS3</li>
+                    <li class="pill">Flexbox &amp; CSS Grid</li>
+                    <li class="pill">JavaScript</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- Project 3 -->
+              <article class="project-card">
+                <div class="project-thumbnail">
+                  <img
+                    src="assets/images/project-safewatch-cv.svg"
+                    alt="Preview of SafeWatch CV showing real-time motion tracking, face detection box, and alert snapshot panel"
+                    width="400"
+                    height="250"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="project-details">
+                  <h4 class="project-title">
+                    <a
+                      class="project-link"
+                      href="https://github.com/kievwykkyd/safewatch-cv"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="SafeWatch CV: Motion-Triggered Security and Face Monitoring System (opens GitHub repository in a new tab)"
+                    >
+                      <span>SafeWatch CV: Motion-Triggered Security and Face Monitoring System</span>
+                      <svg
+                        class="arrow-icon"
+                        viewBox="0 0 20 20"
+                        fill="currentColor"
+                        aria-hidden="true"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
+                          clip-rule="evenodd"
+                        />
+                      </svg>
+                    </a>
+                  </h4>
+
+                  <p class="project-description">
+                    SafeWatch CV is a real-time computer vision security application that monitors
+                    a room or entryway using a standard laptop webcam or recorded video. It
+                    separates moving objects from the static background, tracks their movement
+                    paths with unique IDs, identifies human faces, and automatically saves
+                    timestamped alert snapshots whenever a person is detected.
+                  </p>
+
+                  <dl class="tech-breakdown">
+                    <div class="tech-row">
+                      <dt>Programming Language</dt>
+                      <dd>Python 3</dd>
+                    </div>
+                    <div class="tech-row">
+                      <dt>Computer Vision</dt>
+                      <dd>
+                        OpenCV 4 (opencv-python) for image preprocessing, MOG2 background
+                        subtraction, morphological filtering, contour extraction, and Haar Cascade
+                        face detection
+                      </dd>
+                    </div>
+                    <div class="tech-row">
+                      <dt>Numerical Computing</dt>
+                      <dd>
+                        NumPy (numpy) for array operations and Euclidean distance calculations in
+                        object tracking
+                      </dd>
+                    </div>
+                    <div class="tech-row">
+                      <dt>Standard Libraries</dt>
+                      <dd>argparse, os, time, datetime, collections</dd>
+                    </div>
+                    <div class="tech-row">
+                      <dt>Dev &amp; Version Control</dt>
+                      <dd>Visual Studio Code, Git, GitHub</dd>
+                    </div>
+                  </dl>
+
+                  <ul class="pill-list" aria-label="SafeWatch CV technologies">
+                    <li class="pill">Python 3</li>
+                    <li class="pill">OpenCV 4</li>
+                    <li class="pill">MOG2</li>
+                    <li class="pill">Haar Cascade</li>
+                    <li class="pill">NumPy</li>
+                    <li class="pill">argparse / datetime</li>
+                    <li class="pill">Git &amp; GitHub</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 3: Contact -->
+        <section id="contact" class="section" aria-labelledby="heading-contact">
+          <div class="section-header">
+            <h2 id="heading-contact" class="section-title">Contact</h2>
+          </div>
+
+          <p class="contact-intro">
+            Have a project in mind, a collaboration idea, or just want to say hello? Send a message
+            below.
+          </p>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="contact-name">Name</label>
+                <input
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  class="form-input"
+                  placeholder="Cholo Magbaril"
+                  autocomplete="name"
+                  required
+                  aria-describedby="name-error"
+                />
+                <p id="name-error" class="field-error" role="alert" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-email">Email</label>
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  class="form-input"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                  aria-describedby="email-error"
+                />
+                <p id="email-error" class="field-error" role="alert" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                class="form-input form-textarea"
+                placeholder="Tell me about your project or inquiry..."
+                required
+                aria-describedby="message-error"
+              ></textarea>
+              <p id="message-error" class="field-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">
+                <span>Send Message</span>
+                <svg
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                  class="btn-icon"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M3.105 2.289a.75.75 0 00-.826.95l1.414 4.925A1.5 1.5 0 005.135 9.25h6.115a.75.75 0 010 1.5H5.135a1.5 1.5 0 00-1.442 1.086l-1.414 4.926a.75.75 0 00.826.95 28.896 28.896 0 0015.293-7.154.75.75 0 000-1.115A28.897 28.897 0 003.105 2.289z"
+                  />
+                </svg>
+              </button>
+            </div>
+          </form>
+
+          <!-- Confirmation State -->
+          <div id="form-success" class="form-success" role="status" aria-live="polite" hidden>
+            <div class="success-header">
+              <span class="success-badge" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    fill-rule="evenodd"
+                    d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </span>
+              <h3 class="success-title">Message ready &amp; validated</h3>
+            </div>
+            <p id="success-summary" class="success-text"></p>
+            <div class="success-actions">
+              <a id="mailto-launch" class="btn-primary" href="mailto:choloespina2005@gmail.com">
+                Open in Email App
+              </a>
+              <button type="button" id="reset-form-btn" class="btn-secondary">
+                Send Another Message
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+          <p>
+            Built with <span class="highlight">Semantic HTML5</span>,
+            <span class="highlight">CSS3</span> (Flexbox &amp; Grid), and
+            <span class="highlight">Vanilla JavaScript</span>. Typography set in
+            <span class="highlight">Inter</span> and ready for deployment on
+            <span class="highlight">Vercel</span>.
+          </p>
+          <p class="footer-meta">
+            &copy; <span id="current-year">2026</span> Cholo Magbaril
+          </p>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
