@@ -1,19 +1,18 @@
-# Cholo Magbaril — Personal Portfolio Website (IT 110 Final Project)
+# Cholo Magbaril — Personal Portfolio Website
 
-A clean, responsive personal portfolio website built with semantic **HTML5**, modular **CSS3** (Flexbox, CSS Grid, custom properties, and responsive media queries), and **Vanilla JavaScript**.
+A clean, responsive personal portfolio website built with semantic **HTML5**, modular **CSS3** (Flexbox, CSS Grid, custom properties, and responsive media queries), and **Vanilla JavaScript**, featuring a dark slate (`#0f172a`) and teal (`#5eead4`) design system.
 
 ## Live Demo
 
-- **Vercel Live Demo:** `https://.vercel.app`
+- **Vercel Live Demo:** [https://cholo-magbaril.vercel.app/](https://cholo-magbaril.vercel.app/)
 
-## Features
+## Key Features
 
-- **Responsive Two-Column Split Layout:** Sticky left sidebar on desktop (`>= 1024px`) with Name, Role, Tagline, animated section navigation links, and social links; single-column layout with sticky section headers on tablets and mobile screens down to `375px`.
-- **Animated Scrollspy Navigation:** Automatically updates the active sidebar indicator line as you scroll through **About**, **Skills & Projects**, and **Contact**.
-- **Desktop Project Card Hover Focus:** Hovering or focusing a project card on desktop highlights it and subtly dims sibling cards for focused readability.
-- **Categorized Skills & Featured Projects:** Showcases technical skills with translucent teal pill badges and detailed cards for the **Student Task Reminder System**, **Gaming Landing Page**, and **SafeWatch CV** (linked to its [GitHub repository](https://github.com/kievwykkyd/safewatch-cv)).
+- **Responsive Split-Screen Layout:** Sticky left sidebar on desktop (`>= 1024px`) with Name, Role, Tagline, animated section navigation links, and social links; single-column layout with sticky section headers on tablets and mobile screens down to `375px`.
+- **Scroll-Spy Navigation:** Automatically updates the active sidebar indicator line via `IntersectionObserver` as you scroll through **About**, **Skills & Projects**, **Certifications**, and **Contact**.
+- **Categorized Skills & Project Hover Focus:** Displays categorized skill pills alongside featured cards for the **Student Task Reminder System**, **Gaming Landing Page**, and **SafeWatch CV** (linked to its [GitHub repository](https://github.com/kievwykkyd/safewatch-cv)), with desktop hover focus dimming sibling cards.
+- **Sololearn Certifications Showcase:** Showcases **Introduction to HTML**, **Introduction to CSS**, and **Introduction to JavaScript** certificates with 16:10 thumbnail previews, issue dates, and certificate IDs.
 - **Real-Time Contact Form Validation:** Inline validation for Name, Email, and Message with accessible `aria-invalid` / `aria-live` feedback and a validated confirmation state with an **Open in Email App** action.
-- **Zero Dependencies & Ready for Vercel:** Pure static HTML/CSS/JS with custom SVG assets and no build step required.
 
 ## Tech Stack
 
@@ -21,15 +20,18 @@ A clean, responsive personal portfolio website built with semantic **HTML5**, mo
 - **Styling:** External CSS3 with CSS Custom Properties, Flexbox, CSS Grid, and Media Queries
 - **Scripting:** Vanilla JavaScript (`IntersectionObserver`, `matchMedia`, and DOM validation)
 - **Typography:** [Inter](https://fonts.google.com/specimen/Inter) via Google Fonts
-- **Hosting:** Ready for direct deployment on [Vercel](https://vercel.com/)
+- **Hosting:** Deployed on [Vercel](https://vercel.com/)
 
-## Project Structure
+## Project Folder Structure
 
 ```text
 IT110/
 ├── assets/
 │   └── images/
+│       ├── css_certificate.jpg
 │       ├── favicon.svg
+│       ├── html_certificate.jpg
+│       ├── js_certificate.jpg
 │       ├── project-gaming-landing.svg
 │       ├── project-safewatch-cv.svg
 │       └── project-task-reminder.svg
