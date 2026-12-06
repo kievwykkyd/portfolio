@@ -1,7 +1,7 @@
 /**
  * Cholo Magbaril Portfolio — Main JavaScript
  * Handles scrollspy navigation, desktop project card hover focus,
- * and real-time contact form validation.
+ * certificate lightbox modal, and real-time contact form validation.
  */
 
 'use strict';
@@ -9,6 +9,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   initScrollSpy();
   initProjectHoverFocus();
+  initCertificateModal();
   initContactFormValidation();
   initFooterYear();
 });
@@ -128,6 +129,131 @@ function initProjectHoverFocus() {
   desktopHoverQuery.addEventListener('change', (event) => {
     if (!event.matches) {
       clearHoverFocus();
+    }
+  });
+}
+
+/**
+ * Accessible lightbox modal for previewing Sololearn certificate images.
+ */
+function initCertificateModal() {
+  const modal = document.getElementById('cert-modal');
+  const modalDialog = modal?.querySelector('.cert-modal-dialog');
+  const modalBackdrop = modal?.querySelector('[data-modal-close]');
+  const closeBtn = document.getElementById('cert-modal-close');
+  const modalImg = document.getElementById('cert-modal-img');
+  const modalIssuer = document.getElementById('cert-modal-issuer');
+  const modalDate = document.getElementById('cert-modal-date');
+  const modalTitle = document.getElementById('cert-modal-title');
+  const modalId = document.getElementById('cert-modal-id');
+  const certCards = Array.from(document.querySelectorAll('.cert-card'));
+
+  if (
+    !modal ||
+    !modalDialog ||
+    !modalBackdrop ||
+    !closeBtn ||
+    !modalImg ||
+    !modalIssuer ||
+    !modalDate ||
+    !modalTitle ||
+    !modalId ||
+    !certCards.length
+  ) {
+    return;
+  }
+
+  let lastFocusedCard = null;
+
+  const getFocusableElements = () =>
+    Array.from(
+      modalDialog.querySelectorAll(
+        'button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      )
+    );
+
+  const openModal = (card) => {
+    const img = card.querySelector('.cert-thumbnail img');
+    const issuer = card.querySelector('.pill');
+    const date = card.querySelector('.cert-date');
+    const title = card.querySelector('.cert-title');
+    const certId = card.querySelector('.cert-id span');
+
+    if (!img) {
+      return;
+    }
+
+    lastFocusedCard = card;
+
+    modalImg.setAttribute('src', img.getAttribute('src') || '');
+    modalImg.setAttribute('alt', img.getAttribute('alt') || '');
+    modalIssuer.textContent = issuer ? issuer.textContent.trim() : '';
+    modalDate.textContent = date ? date.textContent.trim() : '';
+    modalTitle.textContent = title ? title.textContent.trim() : '';
+    modalId.textContent = certId ? certId.textContent.trim() : '';
+
+    modal.hidden = false;
+    document.body.classList.add('modal-open');
+    closeBtn.focus();
+  };
+
+  const closeModal = () => {
+    if (modal.hidden) {
+      return;
+    }
+
+    modal.hidden = true;
+    document.body.classList.remove('modal-open');
+    modalImg.removeAttribute('src');
+    modalImg.setAttribute('alt', '');
+
+    if (lastFocusedCard && typeof lastFocusedCard.focus === 'function') {
+      lastFocusedCard.focus();
+    }
+    lastFocusedCard = null;
+  };
+
+  certCards.forEach((card) => {
+    card.addEventListener('click', () => openModal(card));
+    card.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ' || event.key === 'Spacebar') {
+        event.preventDefault();
+        openModal(card);
+      }
+    });
+  });
+
+  closeBtn.addEventListener('click', closeModal);
+  modalBackdrop.addEventListener('click', closeModal);
+
+  document.addEventListener('keydown', (event) => {
+    if (modal.hidden) {
+      return;
+    }
+
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      closeModal();
+      return;
+    }
+
+    if (event.key === 'Tab') {
+      const focusable = getFocusableElements();
+      if (!focusable.length) {
+        event.preventDefault();
+        return;
+      }
+
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+
+      if (event.shiftKey && (document.activeElement === first || !modalDialog.contains(document.activeElement))) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && (document.activeElement === last || !modalDialog.contains(document.activeElement))) {
+        event.preventDefault();
+        first.focus();
+      }
     }
   });
 }

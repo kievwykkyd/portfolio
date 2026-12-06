@@ -427,7 +427,13 @@
 
           <div class="certifications-list">
             <!-- Certification 1 -->
-            <article class="cert-card">
+            <article
+              class="cert-card"
+              tabindex="0"
+              role="button"
+              aria-haspopup="dialog"
+              aria-label="View full-size Sololearn Introduction to HTML certificate"
+            >
               <div class="cert-thumbnail">
                 <img
                   src="assets/images/html_certificate.jpg"
@@ -447,7 +453,13 @@
             </article>
 
             <!-- Certification 2 -->
-            <article class="cert-card">
+            <article
+              class="cert-card"
+              tabindex="0"
+              role="button"
+              aria-haspopup="dialog"
+              aria-label="View full-size Sololearn Introduction to CSS certificate"
+            >
               <div class="cert-thumbnail">
                 <img
                   src="assets/images/css_certificate.jpg"
@@ -467,7 +479,13 @@
             </article>
 
             <!-- Certification 3 -->
-            <article class="cert-card">
+            <article
+              class="cert-card"
+              tabindex="0"
+              role="button"
+              aria-haspopup="dialog"
+              aria-label="View full-size Sololearn Introduction to JavaScript certificate"
+            >
               <div class="cert-thumbnail">
                 <img
                   src="assets/images/js_certificate.jpg"
@@ -603,6 +621,46 @@
           </p>
         </footer>
       </main>
+    </div>
+  </div>
+
+  <!-- Certificate Lightbox Modal -->
+  <div
+    id="cert-modal"
+    class="cert-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cert-modal-title"
+    aria-describedby="cert-modal-meta"
+    hidden
+  >
+    <div class="cert-modal-backdrop" data-modal-close></div>
+    <div class="cert-modal-dialog">
+      <div class="cert-modal-topbar">
+        <div class="cert-modal-meta-top">
+          <span id="cert-modal-issuer" class="pill"></span>
+          <span id="cert-modal-date" class="cert-date"></span>
+        </div>
+        <button
+          type="button"
+          id="cert-modal-close"
+          class="cert-modal-close"
+          aria-label="Close certificate preview"
+        >
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="cert-modal-media">
+        <img id="cert-modal-img" alt="" />
+      </div>
+
+      <div class="cert-modal-info">
+        <h3 id="cert-modal-title" class="cert-modal-title"></h3>
+        <p id="cert-modal-meta" class="cert-modal-id">
+          Certificate ID: <span id="cert-modal-id"></span>
+        </p>
+      </div>
     </div>
   </div>
 
