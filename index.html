@@ -235,6 +235,55 @@
   <!-- Accessibility skip link -->
   <a class="skip-link" href="#content">Skip to Content</a>
 
+  <!-- Mobile Fixed Navbar (visible below 1024px) -->
+  <div class="mobile-navbar">
+    <a href="#top" class="mobile-brand">Cholo Magbaril</a>
+    <button
+      type="button"
+      id="menu-toggle"
+      class="menu-toggle"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+      aria-label="Toggle navigation menu"
+    >
+      <span class="hamburger-bar" aria-hidden="true"></span>
+      <span class="hamburger-bar" aria-hidden="true"></span>
+      <span class="hamburger-bar" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <!-- Mobile Navigation Backdrop & Drawer -->
+  <div id="mobile-menu-backdrop" class="mobile-menu-backdrop" hidden></div>
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>
+    <ul class="mobile-nav-list">
+      <li>
+        <a class="nav-link active" href="#about">
+          <span class="nav-text">About</span>
+        </a>
+      </li>
+      <li>
+        <a class="nav-link" href="#projects-skills">
+          <span class="nav-text">Skills &amp; Projects</span>
+        </a>
+      </li>
+      <li>
+        <a class="nav-link" href="#experience">
+          <span class="nav-text">Experience</span>
+        </a>
+      </li>
+      <li>
+        <a class="nav-link" href="#certifications">
+          <span class="nav-text">Certifications</span>
+        </a>
+      </li>
+      <li>
+        <a class="nav-link" href="#contact">
+          <span class="nav-text">Contact</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
   <div class="page-wrapper">
     <div class="layout">
       <!-- Left Column: Sticky Sidebar / Hero -->

@@ -1,12 +1,83 @@
 'use strict';
 
 document.addEventListener('DOMContentLoaded', () => {
+  initMobileNav();
   initScrollSpy();
   initProjectHoverFocus();
   initCertificateModal();
   initContactFormValidation();
   initFooterYear();
 });
+
+/**
+ * Responsive mobile hamburger navbar and collapsible drawer (< 1024px).
+ */
+function initMobileNav() {
+  const toggleBtn = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const backdrop = document.getElementById('mobile-menu-backdrop');
+  const mobileBrand = document.querySelector('.mobile-brand');
+
+  if (!toggleBtn || !mobileMenu || !backdrop) {
+    return;
+  }
+
+  const mobileLinks = Array.from(mobileMenu.querySelectorAll('.nav-link'));
+  const desktopQuery = window.matchMedia('(min-width: 1024px)');
+
+  const openMenu = () => {
+    mobileMenu.hidden = false;
+    backdrop.hidden = false;
+    toggleBtn.setAttribute('aria-expanded', 'true');
+    document.body.classList.add('menu-open');
+  };
+
+  const closeMenu = ({ restoreFocus = false } = {}) => {
+    if (mobileMenu.hidden) {
+      return;
+    }
+
+    mobileMenu.hidden = true;
+    backdrop.hidden = true;
+    toggleBtn.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('menu-open');
+
+    if (restoreFocus) {
+      toggleBtn.focus();
+    }
+  };
+
+  toggleBtn.addEventListener('click', () => {
+    if (mobileMenu.hidden) {
+      openMenu();
+    } else {
+      closeMenu();
+    }
+  });
+
+  backdrop.addEventListener('click', () => closeMenu());
+
+  mobileLinks.forEach((link) => {
+    link.addEventListener('click', () => closeMenu());
+  });
+
+  if (mobileBrand) {
+    mobileBrand.addEventListener('click', () => closeMenu());
+  }
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && !mobileMenu.hidden) {
+      event.preventDefault();
+      closeMenu({ restoreFocus: true });
+    }
+  });
+
+  desktopQuery.addEventListener('change', (event) => {
+    if (event.matches) {
+      closeMenu();
+    }
+  });
+}
 
 /**
  * Synchronizes sidebar navigation active state with visible sections.
