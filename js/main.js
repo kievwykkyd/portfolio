@@ -1,9 +1,3 @@
-/**
- * Cholo Magbaril Portfolio — Main JavaScript
- * Handles scrollspy navigation, desktop project card hover focus,
- * certificate lightbox modal, and real-time contact form validation.
- */
-
 'use strict';
 
 document.addEventListener('DOMContentLoaded', () => {
