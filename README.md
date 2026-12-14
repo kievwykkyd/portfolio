@@ -8,10 +8,11 @@ A clean, responsive personal portfolio website built with semantic **HTML5**, mo
 
 ## Key Features
 
-- **Responsive Split-Screen Layout:** Sticky left sidebar on desktop (`>= 1024px`) with Name, Role, Tagline, animated section navigation links, and social links; single-column layout with sticky section headers on tablets and mobile screens down to `375px`.
-- **Scroll-Spy Navigation:** Automatically updates the active sidebar indicator line via `IntersectionObserver` as you scroll through **About**, **Skills & Projects**, **Certifications**, and **Contact**.
-- **Categorized Skills & Project Hover Focus:** Displays categorized skill pills alongside featured cards for the **Student Task Reminder System**, **Gaming Landing Page**, and **SafeWatch CV** (linked to its [GitHub repository](https://github.com/kievwykkyd/safewatch-cv)), with desktop hover focus dimming sibling cards.
-- **Sololearn Certifications Showcase:** Showcases **Introduction to HTML**, **Introduction to CSS**, and **Introduction to JavaScript** certificates with 16:10 thumbnail previews, issue dates, and certificate IDs.
+- **Responsive Split-Screen Layout:** Sticky left sidebar on desktop (`>= 1024px`) featuring a circular formal profile portrait (`profile_picture.jpg`) centered above Name, Role, Tagline, animated section navigation links, and social links; single-column layout with sticky section headers on tablets and mobile screens down to `375px`.
+- **Scroll-Spy Navigation:** Automatically updates the active sidebar indicator line via `IntersectionObserver` as you scroll through **About**, **Skills & Projects**, **Experience**, **Certifications**, and **Contact**.
+- **Categorized Skills & Project Hover Focus:** Displays categorized skill pills alongside featured cards with real project screenshots (`PNG`/`JPG`) and GitHub repository links for the **[Student Task Reminder System](https://github.com/kievwykkyd/student-task-reminder)**, **[Gaming Landing Page](https://github.com/kievwykkyd/you-gaming)**, and **[SafeWatch CV](https://github.com/kievwykkyd/safewatch-cv)**, with desktop hover focus dimming sibling cards.
+- **Academic Experience Timeline:** Highlights BSIT academic background at Caraga State University (CSU) (`2024 — PRESENT`) with coursework focus areas and skill badges.
+- **Sololearn Certifications Showcase & Lightbox Modal:** Showcases **Introduction to HTML**, **Introduction to CSS**, and **Introduction to JavaScript** certificates with 16:10 thumbnail previews, issue dates, certificate IDs, and an accessible full-size preview lightbox modal (`role="dialog"`, Escape/backdrop close, focus trap).
 - **Real-Time Contact Form Validation:** Inline validation for Name, Email, and Message with accessible `aria-invalid` / `aria-live` feedback and a validated confirmation state with an **Open in Email App** action.
 
 ## Tech Stack
@@ -32,9 +33,10 @@ IT110/
 │       ├── favicon.svg
 │       ├── html_certificate.jpg
 │       ├── js_certificate.jpg
-│       ├── project-gaming-landing.svg
-│       ├── project-safewatch-cv.svg
-│       └── project-task-reminder.svg
+│       ├── profile_picture.jpg
+│       ├── project-gaming-landing.jpg
+│       ├── project-safewatch-cv.png
+│       └── project-task-reminder.png
 ├── css/
 │   └── style.css
 ├── js/
